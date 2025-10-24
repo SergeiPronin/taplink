@@ -73,3 +73,39 @@ body {
   color: #6a6a6a;
   margin-top: 1px;
 }
+
+.card {
+  background: #ffffff;
+  box-shadow: 0px 4px 30px rgba(0, 0, 0, 0.05);
+  border-radius: 10px;
+  margin-top: 11px;
+  margin-bottom: 11px;
+  padding: 20px;
+  padding-bottom: 10px;
+}
+
+.buttons {
+  display: block;
+  justify-content: space-between;
+  max-width: 260px;
+  margin: auto;
+}
+
+.button {
+  background-color: #000000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 36px;
+  width: 100%;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.button.vk {
+  background: #4c75a3;
+}
+
+.button.tg {
+  background: #0088cc;
+}
