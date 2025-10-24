@@ -10,6 +10,7 @@ body {
 }
 
 .page-wrapper {
+  overflow: hidden;
   max-width: 375px;
   margin: auto;
   background: #f7f7f7;
@@ -17,9 +18,14 @@ body {
   border-radius: 20px;
 }
 
+.container {
+  max-width: 300px;
+  margin: auto;
+}
+
 .header {
   color: #ffffff;
-  padding: 35px 51px 197px;
+  padding: 35px 51px 126px;
   background: linear-gradient(0deg, rgba(58, 58, 58, 0.7), rgba(58, 58, 58, 0.7)), url('../img/header-bg.png') no-repeat center / cover;
   border-radius: 0px 0px 90px 90px;
 }
@@ -34,4 +40,36 @@ body {
   font-weight: 400;
   font-size: 16px;
   line-height: 19px;
+}
+
+.user {
+  margin-top: -60px;
+  text-align: center;
+  background: #ffffff;
+  box-shadow: 0px 4px 30px rgba(0, 0, 0, 0.05);
+  border-radius: 10px;
+  padding-bottom: 18px;
+}
+
+.user-avatar {
+  margin-top: -45px;
+  border-radius: 50%;
+  object-fit: cover;
+  border-radius: 4px solid #ffffff;
+}
+
+.user-name {
+  margin-top: 0;
+  margin-bottom: 1px;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 24px;
+}
+
+.user-description {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 17px;
+  color: #6a6a6a;
+  margin-top: 1px;
 }
